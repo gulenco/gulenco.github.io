@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gulen the Pigeon</title>
+<style>
+:root{--bg:#07111f;--card:rgba(255,255,255,.08);--text:#fff;--accent:#66aaff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui;background:radial-gradient(circle at top,#18355f,#07111f 70%);color:var(--text);perspective:1600px;overflow-x:hidden}
+nav{position:fixed;top:20px;left:50%;transform:translateX(-50%) rotateX(10deg);width:min(1100px,92%);
+display:flex;justify-content:space-between;align-items:center;padding:16px 28px;background:rgba(255,255,255,.08);
+backdrop-filter:blur(18px);border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:24px}
+.logo img{width:48px;height:48px;border-radius:50%;border:2px solid #fff3}
+.hero{height:100vh;display:grid;place-items:center}
+.heroBox{transform-style:preserve-3d;transform:rotateX(18deg) rotateY(-10deg);
+background:rgba(255,255,255,.08);padding:60px;border-radius:30px;
+box-shadow:0 40px 80px rgba(0,0,0,.45);transition:.5s}
+.heroBox:hover{transform:rotateX(8deg) rotateY(8deg) translateZ(40px)}
+.heroBox h1{font-size:72px;text-shadow:0 10px 20px #000}
+.heroBox p{margin-top:16px}
+.grid{max-width:1200px;margin:auto;padding:60px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.card{transform-style:preserve-3d;background:rgba(255,255,255,.08);backdrop-filter:blur(20px);padding:28px;border-radius:24px;
+box-shadow:0 25px 50px rgba(0,0,0,.35);transition:.35s}
+.card:hover{transform:rotateX(12deg) rotateY(-12deg) translateZ(35px) scale(1.03)}
+.card h2{transform:translateZ(35px)}
+.card p,.card a{display:block;transform:translateZ(20px);margin-top:12px;color:white}
+footer{text-align:center;padding:40px;opacity:.7}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo"><img src="images/gulen.png"><span>Gulen the Pigeon</span></div>
+<div>Projects • About • Instagram</div>
+</nav>
+<section class="hero">
+<div class="heroBox">
+<h1>Welcome to Gulen's World</h1>
+<p>Everything has a floating 3D effect.</p>
+</div>
+</section>
+<section class="grid">
+<div class="card"><h2>🎮 Gulen Gaming</h2><p>Gaming content.</p><a href="#">Open →</a></div>
+<div class="card"><h2>📦 KurlykYashik</h2><p>Creative projects.</p><a href="#">Open →</a></div>
+<div class="card"><h2>📷 Instagram</h2><p>Follow Gulen.</p><a href="https://instagram.com/your_username">Visit →</a></div>
+</section>
+<footer>© 2026 Gulen the Pigeon</footer>
+</body>
+</html>
